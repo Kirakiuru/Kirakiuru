@@ -4,8 +4,6 @@
 
 Multi-stage pipelines, prompt architecture, and evaluation loops for output quality. My focus is making generative models behave predictably: strict contracts between stages, review loops that send rejected output back with feedback, and measurable quality targets instead of vibes.
 
-→ **[aikir.space](https://aikir.space)**
-
 ---
 
 ### What I work with
@@ -30,4 +28,4 @@ Multi-stage pipelines, prompt architecture, and evaluation loops for output qual
 
 ### Contact
 
-[Email](mailto:kir.volkof@gmail.com) · [Telegram](https://t.me/kikir_kir) · [LinkedIn](https://linkedin.com/in/kirill-piatakin) · [aikir.space](https://aikir.space)
+[Email](mailto:kir.volkof@gmail.com) · [Telegram](https://t.me/kikir_kir) · [LinkedIn](https://linkedin.com/in/kirill-piatakin)
